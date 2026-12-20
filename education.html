@@ -1138,7 +1138,7 @@
             <div class="apple-card-scrim"></div>
             <div class="apple-card-content">
                 <span class="apple-card-category">Artificial Intelligence</span>
-                <h3 class="apple-card-title">What I ask before I ever pick an AI tool.</h3>
+                <h3 class="apple-card-title">How I decide where AI is worth the investment.</h3>
             </div>
         </div>
 
@@ -1609,40 +1609,26 @@ flowchart LR
     },
     ai: {
         category: 'Artificial Intelligence',
-        title: 'What I ask before I ever pick an AI tool.',
+        title: 'How I decide where AI is worth the investment.',
         subtitle: '',
         accent: '#7dd3fc',
         bgClass: 'card-ai',
         body: `
-            <p class="mock-intro-text">Before I touch a model, I ask a boring question first. What do we need AI for, what's the use case, and what gap is it closing. If I can't answer that in a sentence, I'm not ready to pick a tool yet.</p>
-            <div class="mock-callout"><strong>Data is abundant. Attention and compute are not.</strong> I would rather curate a small set of trusted, relevant inputs around a business decision than feed every available record into a model. I want to measure progress by better decisions, time saved, and cost per useful outcome, not by how much data we process or how many tokens we consume.</div>
-            <div class="mock-callout"><strong>Big vision, small bets.</strong> An ambitious AI strategy is only useful if the people using it understand it and the team can deliver and maintain it. Start with a narrow problem, establish a baseline, prove value, and expand when the evidence supports it. I prefer to build around capabilities that exist today rather than depend on a vendor's future roadmap.</div>
+            <p class="mock-intro-text">Companies have access to an enormous amount of data. Our time, attention, and compute budgets are limited. I think a big part of doing AI well is knowing which information is worth working with in the first place, and which decisions we can actually improve with it.</p>
+            <p class="mock-intro-text">When I look at an AI use case, I want to understand the business problem, who's going to use it, and how we'll measure the return. I start with a manageable problem, prove the value, and scale when the results justify it. The team needs to be able to maintain the system as the technology changes.</p>
             <div class="mock-timeline">
                 <div class="mock-timeline-track"></div>
                 <div class="mock-timeline-beam"></div>
-                <div class="mock-timeline-step"><div class="mock-timeline-dot" aria-hidden="true">01</div><div class="mock-timeline-body"><div class="mock-timeline-label">01 / THE USE CASE</div><h4>Name the gap before the model</h4><p>What's missing right now, and what does AI cover that a simpler tool wouldn't. I want that answered in plain language before anything gets built.</p></div></div>
-                <div class="mock-timeline-step"><div class="mock-timeline-dot" aria-hidden="true">02</div><div class="mock-timeline-body"><div class="mock-timeline-label">02 / THE DATA</div><h4>Managed and labeled, now and later</h4><p>Is the data clean and labeled today, and who's still doing that labeling six months from now. A model is only as good as the discipline behind the data feeding it.</p></div></div>
-                <div class="mock-timeline-step"><div class="mock-timeline-dot" aria-hidden="true">03</div><div class="mock-timeline-body"><div class="mock-timeline-label">03 / PROBABILISTIC, NOT DETERMINISTIC</div><h4>Know what you're asking for</h4><p>An LLM generates a likely answer. That's a real problem for open-ended generation, but checking something against a rule, a board cut to spec, a spark plug's size, a solution's pH, how satisfied a customer sounds, is a narrower and more reliable job. I've built RAG systems, AI that checks its answer against real reference material instead of guessing, for exactly that kind of check.</p></div></div>
-                <div class="mock-timeline-step"><div class="mock-timeline-dot" aria-hidden="true">04</div><div class="mock-timeline-body"><div class="mock-timeline-label">04 / SQUINT-YOUR-EYE CHECKS</div><h4>Good for the rough cut</h4><p>Even when it works, it's a fast first pass. Squint at it, get a read, in scope or out. Getting that wrong on a spec check has a real cost, so knowing which checks are worth automating and which ones still need a real second look takes business acumen, not a working model alone.</p></div></div>
+                <div class="mock-timeline-step"><div class="mock-timeline-dot" aria-hidden="true">01</div><div class="mock-timeline-body"><div class="mock-timeline-label">01 / VALUE</div><h4>What will improve?</h4><p>Identify the decision or task, establish a baseline, and agree on what success looks like.</p></div></div>
+                <div class="mock-timeline-step"><div class="mock-timeline-dot" aria-hidden="true">02</div><div class="mock-timeline-body"><div class="mock-timeline-label">02 / DATA AND TRUST</div><h4>What information do we need?</h4><p>Curate reliable, relevant data. Use explicit rules for deterministic checks and validation, reference evidence, and human review for probabilistic outputs.</p></div></div>
+                <div class="mock-timeline-step"><div class="mock-timeline-dot" aria-hidden="true">03</div><div class="mock-timeline-body"><div class="mock-timeline-label">03 / EXECUTION</div><h4>Can we sustain the value?</h4><p>Track time saved, output quality, adoption, and cost per useful outcome. Account for maintenance, integration effort, and dependence on vendor roadmaps.</p></div></div>
             </div>
-
-            <div class="mock-compare-table" role="table" aria-label="How I read generative AI output">
-                <div class="mock-compare-cell mock-compare-head">Output</div>
-                <div class="mock-compare-cell">Creates a likely answer from context, useful for drafting, exploring, synthesizing, and finding a path. Most business systems need the same result every time, especially in finance, quality, compliance, and operations.</div>
-                <div class="mock-compare-cell mock-compare-head">Risk</div>
-                <div class="mock-compare-cell">Inference can sound confident even when the data or prompt is incomplete, so the system needs verification, audit trails, and a human who owns the decision.</div>
-                <div class="mock-compare-cell mock-compare-head">Best use</div>
-                <div class="mock-compare-cell">Augment the human. Compress the time between question and a useful first draft, while people stay responsible for judgment, approvals, and final action.</div>
-            </div>
-
-            <div class="mock-callout"><strong>My rule of thumb:</strong> the clearer the use case and the cleaner the data, the more I trust the answer. The fuzzier either one is, the more I treat the output as a starting point.</div>
-            <div class="mock-callout"><strong>The tradeoff:</strong> AI lowers the barrier to learn and build, which is a huge advantage. If people never practice thinking on their feet without it, they can lose the ability to reason through ambiguity when the tool is wrong, unavailable, or outside its depth.</div>
             <div class="mock-track-record">
                 <div class="mock-track-label">Where this shows up</div>
-                <div class="mock-track-item"><div class="mock-track-company">Takeda Pharmaceuticals</div><p>Built a Copilot instruction layer with synonym mappings over the Qualification Matrix model, so answers stay consistent no matter who's asking.</p></div>
-                <div class="mock-track-item"><div class="mock-track-company">SaaS Startup, Singapore</div><p>Program Manager over CCTV-based computer vision deployments across Singapore, Malaysia, and Vietnam.</p></div>
-                <div class="mock-track-item"><div class="mock-track-company">Personal project, AI Council</div><p>Hub-and-spoke multi-agent system where a risk classifier gates every file, shell, or outbound action, and the cheapest capable model runs each task.</p></div>
-                <div class="mock-track-item"><div class="mock-track-company">Anthropic, Credential</div><p>Model Context Protocol Certification, 2026. Agentic AI, governed multi-agent systems, production deployment patterns.</p></div>
+                <div class="mock-track-item"><div class="mock-track-company">Takeda Pharmaceuticals</div><p>Built a Copilot instruction layer with synonym mappings over the Qualification Matrix model to keep answers grounded in shared business definitions.</p></div>
+                <div class="mock-track-item"><div class="mock-track-company">SaaS Startup, Singapore</div><p>Program Manager for CCTV-based computer vision deployments across Singapore, Malaysia, and Vietnam.</p></div>
+                <div class="mock-track-item"><div class="mock-track-company">Personal project, AI Council</div><p>Hub-and-spoke agent system with risk classification, approval gates, and model selection based on task requirements and cost.</p></div>
+                <div class="mock-track-item"><div class="mock-track-company">Anthropic, Credential</div><p>Model Context Protocol Certification, 2026.</p></div>
             </div>
         `
     },
