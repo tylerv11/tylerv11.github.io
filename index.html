@@ -1583,6 +1583,18 @@
 
         .exp-tile-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
 
+        .exp-tile-video {
+            display: block;
+            width: 100%;
+            max-width: 720px;
+            height: auto;
+            aspect-ratio: 16 / 9;
+            margin: 0 auto 16px;
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            background: #000;
+        }
+
         .exp-btn-primary {
             display: inline-flex;
             align-items: center;
@@ -4577,12 +4589,12 @@
                     </div>
                     <div class="exp-tile-meta">
                         <div class="exp-tile-name">SurfTime: California Surf Conditions</div>
-                        <div class="exp-tile-tagline">Single public link &middot; Supabase-backed data &middot; deployed on Vercel</div>
+                        <div class="exp-tile-tagline">Retired December 2026 &middot; saved snapshot on Vercel</div>
                         <div class="exp-tile-tags">
                             <span class="exp-tag">Next.js</span>
                             <span class="exp-tag">Supabase</span>
                             <span class="exp-tag">Python</span>
-                            <span class="exp-tag green">Live Data</span>
+                            <span class="exp-tag">Archived</span>
                         </div>
                     </div>
                     <div class="exp-tile-arrow"><i class="fas fa-chevron-down"></i></div>
@@ -4592,8 +4604,8 @@
                         <div class="exp-tile-content">
                             <div class="exp-sat-stats">
                                 <div class="exp-sat-stat">
-                                    <span class="exp-sat-stat-val">20</span>
-                                    <span class="exp-sat-stat-label">Live Breaks</span>
+                                    <span class="exp-sat-stat-val">25</span>
+                                    <span class="exp-sat-stat-label">Surf Breaks</span>
                                 </div>
                                 <div class="exp-sat-stat">
                                     <span class="exp-sat-stat-val">4</span>
@@ -4604,10 +4616,14 @@
                                     <span class="exp-sat-stat-label">Daypart Views</span>
                                 </div>
                             </div>
-                            <p class="exp-tile-desc-text" style="padding-top:0;">SurfTime is a live California surf dashboard built with <strong style="color:var(--text-primary)">Next.js</strong>, <strong style="color:var(--text-primary)">Supabase Postgres</strong>, and <strong style="color:var(--text-primary)">Vercel</strong>. A Python pipeline pulls buoy, wind, and tide data, scores each break, and writes the latest conditions into Supabase so the app can render a map, ranked list, and time-of-day views from one canonical production URL: <strong style="color:var(--text-primary)">surftimeca.vercel.app</strong>.</p>
+                            <video class="exp-tile-video" controls muted playsinline preload="none" width="1920" height="1080" poster="assets/video/surftime-poster.jpg" aria-label="SurfTime walkthrough video (silent)">
+                                <source src="assets/video/surftime-demo.mp4" type="video/mp4">
+                                <a href="assets/video/surftime-demo.mp4">Watch the SurfTime walkthrough</a>
+                            </video>
+                            <p class="exp-tile-desc-text" style="padding-top:0;">SurfTime was a California surf dashboard built with <strong style="color:var(--text-primary)">Next.js</strong>, <strong style="color:var(--text-primary)">Supabase Postgres</strong>, and <strong style="color:var(--text-primary)">Vercel</strong>. A Python pipeline pulled buoy, wind, and tide data once a day, scored each break, and wrote the results into Supabase for a map, ranked list, and time-of-day views. It was retired in December 2026. <strong style="color:var(--text-primary)">surftimeca.vercel.app</strong> now serves a saved snapshot.</p>
                             <div class="exp-tile-actions">
                                 <a href="https://surftimeca.vercel.app" target="_blank" rel="noopener" class="exp-btn-primary">
-                                    <i class="fas fa-external-link-alt"></i> Live SurfTime
+                                    <i class="fas fa-external-link-alt"></i> Explore the snapshot
                                 </a>
                             </div>
                         </div>
@@ -6560,14 +6576,14 @@ flowchart LR
                     mapLabel: 'SurfTime', mapSub: '/ Surf Conditions',
                     skills: ['Analytics', 'Visualization', 'Operations'],
                     skillNotes: {
-                        'Analytics': 'Pulls buoy, wind, and tide data via a Python pipeline and scores each break for current conditions.',
-                        'Visualization': 'Renders a live map, ranked list, and time-of-day views from one canonical production URL.',
-                        'Operations': 'Fully automated pipeline writes the latest conditions into Supabase with no manual refresh step.',
+                        'Analytics': 'Pulled buoy, wind, and tide data through a Python pipeline and scored each break.',
+                        'Visualization': 'Rendered a map, ranked list, and time-of-day views of the scored breaks.',
+                        'Operations': 'A scheduled GitHub Actions job ran the pipeline daily and wrote the results to Supabase.',
                     },
                     problem: 'Surfers need a single, ranked view of current conditions across California breaks instead of checking scattered buoy/tide sources.',
-                    approach: 'Built a Python pipeline scoring live buoy, wind, and tide data, served through a Next.js/Supabase map and ranked list.',
-                    outcome: 'Live production dashboard (surftimeca.vercel.app) ranking California surf breaks by real-time conditions.',
-                    metrics: ['Live buoy/wind/tide data', 'Map + ranked list views'],
+                    approach: 'Built a Python pipeline that scored buoy, wind, and tide data, served through a Next.js/Supabase map and ranked list.',
+                    outcome: 'Ran as a daily-updated dashboard ranking 25 California surf breaks. Retired December 2026; surftimeca.vercel.app serves a saved snapshot.',
+                    metrics: ['25 surf breaks', 'Map + ranked list views'],
                 },
                 {
                     title: 'Sr. Data and Analytics Engineer',
