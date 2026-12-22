@@ -4178,6 +4178,37 @@
         <!-- ===== EXPANDABLE EXPERIMENT TILES ===== -->
         <div class="exp-tiles">
 
+            <!-- Tyler RAG -->
+            <div class="exp-tile reveal" id="exp-tile-tylerrag">
+                <div class="exp-tile-header" onclick="toggleExpTile('tylerrag')" role="button" aria-expanded="false" aria-controls="exp-body-tylerrag">
+                    <div class="exp-tile-icon-wrap">
+                        <i class="fas fa-magnifying-glass" style="color:var(--accent)"></i>
+                    </div>
+                    <div class="exp-tile-meta">
+                        <div class="exp-tile-name">Tyler RAG &middot; Career</div>
+                        <div class="exp-tile-tagline">In the works &middot; ask questions about my experience and projects</div>
+                        <div class="exp-tile-tags">
+                            <span class="exp-tag">RAG</span>
+                            <span class="exp-tag">Supabase pgvector</span>
+                            <span class="exp-tag">Vercel</span>
+                            <span class="exp-tag green">In the Works</span>
+                        </div>
+                    </div>
+                    <div class="exp-tile-arrow"><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <div class="exp-tile-body" id="exp-body-tylerrag">
+                    <div class="exp-tile-body-inner">
+                        <div class="exp-tile-content">
+                            <p class="exp-tile-desc-text">This one is in the works. It is a small retrieval-augmented assistant: my resume and project write-ups are split into short passages and stored as vectors in Supabase Postgres (pgvector). Each question is matched by meaning and by keywords, the best passages are re-ranked, and a small model answers from those alone. It runs on Vercel, with per-visitor limits and a daily spending cap.</p>
+                            <p class="exp-tile-desc-text"><a href="https://tyler-rag-career.vercel.app" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline;">Try the early version &#8599;</a></p>
+                        </div>
+                        <div class="exp-tile-close-row">
+                            <button class="exp-tile-close-btn" onclick="toggleExpTile('tylerrag')"><i class="fas fa-times"></i> Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <!-- Plutus Markets -->
             <div class="exp-tile reveal reveal-delay-1" id="exp-tile-plutus">
                 <div class="exp-tile-header" onclick="toggleExpTile('plutus')" role="button" aria-expanded="false" aria-controls="exp-body-plutus">
@@ -7983,5 +8014,6 @@ flowchart LR
     </script>
 
 
+<script src="rag-tab.js?v=1" defer></script>
 </body>
 </html>
