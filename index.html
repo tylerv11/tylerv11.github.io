@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Tyler Vincent - Engineer. Builder. Creator.</title>
+    <title>Tyler Vincent | Senior Analytics Engineer</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -658,6 +658,28 @@
             font-weight: 400;
             margin-bottom: 32px;
             animation: fadeInUp 0.8s 0.25s var(--transition-smooth) both;
+        }
+
+        /* I show my name small above the headline now that the H1 carries my title */
+        .hero-kicker {
+            font-family: var(--font-display);
+            font-size: clamp(0.85rem, 1.2vw, 1rem);
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            color: var(--text-secondary);
+            margin-bottom: 8px;
+            animation: fadeInUp 0.8s 0.05s var(--transition-smooth) both;
+        }
+
+        /* I shrink the H1 a little because it's a full sentence instead of my name */
+        .hero-col-main .hero-name { font-size: clamp(1.7rem, 3.4vw, 2.6rem); }
+
+        /* I keep the target-role line quiet so it reads as a fact, not a pitch */
+        .hero-target {
+            font-size: clamp(0.85rem, 1.3vw, 0.95rem);
+            color: var(--text-muted);
+            margin: -18px 0 28px;
+            animation: fadeInUp 0.8s 0.3s var(--transition-smooth) both;
         }
 
         .hero-actions {
@@ -3352,19 +3374,18 @@
                     <span class="dot"></span>
                     Open to opportunities
                 </div>
-                <h1 class="hero-name">Hi, I'm Tyler Vincent.</h1>
-        <p class="hero-title">
-            <span class="line">Analytics Engineering.</span>
-            <span class="sep">/</span>
-            <span class="line outline">Data Systems.</span>
-            <span class="sep">/</span>
-            <span class="line gradient">Operational Intelligence.</span>
-        </p>
+                <!-- I keep my name visible but small, so the headline can say what I do -->
+                <p class="hero-kicker">Tyler Vincent</p>
+                <h1 class="hero-name">Senior Analytics Engineer turning manufacturing data into decisions.</h1>
+        <!-- I swapped the three abstract nouns for one proof line, using numbers straight from my resume -->
         <p class="hero-subtitle">
-            Analytics and data systems engineer building governed pipelines, semantic models, and operational intelligence platforms across manufacturing, AI, e-commerce, defense, and aerospace.
+            At Takeda I cut manufacturing cycle time 27% (30 to 22 min) and removed 15,000+ hours a year of manual reconciliation across 23+ sites.
         </p>
+        <!-- I state the role I want so a recruiter doesn't have to guess -->
+        <p class="hero-target">Looking for Senior Analytics Engineer and Data Engineer roles in Los Angeles.</p>
         <div class="hero-actions" style="animation: fadeInUp 0.8s 0.35s var(--transition-smooth) both;">
-            <a href="#work" class="btn-glass">See My Work <i class="fas fa-arrow-down"></i></a>
+            <a href="takeda-case-study.html" class="btn-glass">Read the case study <i class="fas fa-arrow-right"></i></a>
+            <a href="#work" class="btn-secondary">See My Work <i class="fas fa-arrow-down"></i></a>
                     <a href="#contact" class="btn-secondary">Get in touch</a>
                 </div>
 
@@ -3453,6 +3474,13 @@
     <div class="kpi-dashboard reveal" id="kpi-dashboard">
         <div class="kpi-grid" id="kpi-grid">
             <!-- tiles injected by JS -->
+            <!-- I keep plain copies of the values here so anything that reads the raw HTML sees real numbers; JS swaps in the full tiles -->
+            <div class="kpi-tile"><div class="kpi-value">$1.8M+</div><div class="kpi-label">Business Value Delivered</div></div>
+            <div class="kpi-tile"><div class="kpi-value">15,000+</div><div class="kpi-label">Annual Hours Saved</div></div>
+            <div class="kpi-tile"><div class="kpi-value">100M+</div><div class="kpi-label">Source Records Processed</div></div>
+            <div class="kpi-tile"><div class="kpi-value">$6.5M+</div><div class="kpi-label">Business Opportunity Identified</div></div>
+            <div class="kpi-tile"><div class="kpi-value">65+</div><div class="kpi-label">Data Products Shipped</div></div>
+            <div class="kpi-tile"><div class="kpi-value">400+</div><div class="kpi-label">People Coached</div></div>
         </div>
     </div>
 
@@ -3590,7 +3618,7 @@
                     </div>
                     <h3>Hermes: LA Events Scout &amp; Newsletter</h3>
                     <div class="card-company">Personal Project &middot; Next.js, Supabase, Python</div>
-                    <p>A 35-source scouting pipeline that ingests, dedupes, geocodes, and editorially tiers hundreds of LA-area events daily, surfacing them through a filterable web app and a weekly newsletter — built end-to-end from ingestion to admin review to public delivery.</p>
+                    <p>A 23-source scouting pipeline that ingests, dedupes, geocodes, and editorially tiers hundreds of LA-area events daily, surfacing them through a filterable web app and a weekly newsletter — built end-to-end from ingestion to admin review to public delivery.</p>
                     <div class="project-meta" aria-label="Project metadata">
                         <span><strong>Scale</strong>700+ active events across 6 LA/OC/SD regions</span>
                         <span><strong>Stack</strong>Next.js, Supabase Postgres, Python, Vercel</span>
@@ -3702,7 +3730,7 @@
                     <div class="card-company">Graymatics</div>
                     <p>Led computer vision analytics deployments across international teams, translating CCTV-derived object recognition into operational reporting and delivery programs.</p>
                     <div class="project-meta" aria-label="Project metadata">
-                        <span><strong>Scope</strong>8 international deployments</span>
+                        <span><strong>Scope</strong>7 cloud-to-edge deployments across SE Asia</span>
                         <span><strong>Stack</strong>Computer vision, analytics, client delivery</span>
                         <span><strong>Focus</strong>AI program management and rollout governance</span>
                     </div>
@@ -4578,7 +4606,7 @@
                     </div>
                     <div class="exp-tile-meta">
                         <div class="exp-tile-name">Hermes: LA Events Scout &amp; Newsletter</div>
-                        <div class="exp-tile-tagline">35-source ingestion &middot; LLM editorial tiering &middot; weekly newsletter</div>
+                        <div class="exp-tile-tagline">23-source ingestion &middot; LLM editorial tiering &middot; weekly newsletter</div>
                         <div class="exp-tile-tags">
                             <span class="exp-tag">Next.js</span>
                             <span class="exp-tag">Supabase</span>
@@ -4593,7 +4621,7 @@
                         <div class="exp-tile-content">
                             <div class="exp-sat-stats">
                                 <div class="exp-sat-stat">
-                                    <span class="exp-sat-stat-val">35</span>
+                                    <span class="exp-sat-stat-val">23</span>
                                     <span class="exp-sat-stat-label">Ingestion Sources</span>
                                 </div>
                                 <div class="exp-sat-stat">
@@ -5532,9 +5560,7 @@ flowchart LR
                         </div>
                     </div>
                     <div class="diagram-scroll-hint"><i class="fas fa-arrows-left-right"></i> Scroll to see the full pipeline</div>
-                    <div class="drawer-link-row">
-                        <a class="drawer-link" href="https://github.com/tylerv11/hermes-events/blob/main/pipeline-diagram.html" target="_blank" rel="noopener"><i class="fab fa-github"></i> Repo Folder</a>
-                    </div>
+                    <!-- I removed the Repo Folder link here: hermes-events is a private repo, so visitors got a GitHub 404 -->
                 </div>
             </div>
 
@@ -6586,7 +6612,7 @@ flowchart LR
                         'Analytics': 'Built Supabase/Postgres pipelines to geocode, dedupe, and rank 700+ LA-area events across 6 regions.',
                         'AI / ML': 'LLM-driven editorial tiering (Can’t Miss / Worth It / FYI) and category classification with a keyword-rule fallback layer.',
                         'Product': 'Shipped a public filterable web app, admin review dashboard, and weekly newsletter from a single Supabase-backed product.',
-                        'Operations': 'Built source health monitoring, image backfill, and rate-limited public endpoints to keep a 35-source pipeline running unattended.',
+                        'Operations': 'Built source health monitoring, image backfill, and rate-limited public endpoints to keep a 23-source pipeline running unattended.',
                     },
                     problem: 'LA event listings are scattered across 23 disconnected sources with no unified, editorially-ranked view.',
                     approach: 'Built a Python ingestion pipeline (geocoding, dedupe, LLM tiering) feeding a Next.js/Supabase app and a weekly newsletter.',
@@ -6681,13 +6707,13 @@ flowchart LR
                     skills: ['AI / ML', 'Product', 'Leadership'],
                     skillNotes: {
                         'AI / ML': 'Led Computer Vision programs using object recognition in CCTV footage for real-time analytics.',
-                        'Product': 'Managed product delivery across 8 international deployments for commercial and government clients.',
-                        'Leadership': 'Coordinated cross-cultural engineering and delivery teams across 3+ continents.',
+                        'Product': 'Managed product delivery across 7 cloud-to-edge deployments for commercial and government clients.',
+                        'Leadership': 'Coordinated cross-cultural engineering and delivery teams across SE Asia.',
                     },
                     problem: 'Clients needed real-time intelligence from CCTV footage across diverse global environments.',
-                    approach: 'Led Computer Vision programs, coordinating 8 international deployments for commercial and government clients.',
-                    outcome: 'Delivered 8+ live deployments across 3 continents with commercial and government clients.',
-                    metrics: ['8+ deployments', "Gov't + commercial clients"],
+                    approach: 'Led Computer Vision programs, coordinating 7 cloud-to-edge deployments for commercial and government clients.',
+                    outcome: 'Delivered 7 cloud-to-edge computer vision deployments, including 2 product launches, across SE Asia.',
+                    metrics: ['7 deployments', "Gov't + commercial clients"],
                 },
                 {
                     title: 'Senior Thesis \u2014 Algorithm Optimization',
@@ -7284,8 +7310,8 @@ flowchart LR
                 {
                     value: '15,000+', label: 'Annual Hours Saved',
                     how: 'Delivered outcome across 23+ GxP-regulated global sites — not a projection scaled from one site. Measured at the team level across documented deployments of governed, automated pipelines that replaced manual cross-functional reporting.',
-                    context: 'Driven primarily by replacing manual cross-functional reporting with governed, automated Power BI pipelines. Savings are measured at the team level, then extrapolated across documented deployment scope.',
-                    inclusions: 'Power BI dashboards replacing manual reporting cycles, satellite scheduling automation, CCTV analytics removing manual video review across 8 global deployments.',
+                    context: 'Driven primarily by replacing manual cross-functional reporting with governed, automated Power BI pipelines. Savings are measured at the team level for each documented deployment, not projected from one site.',
+                    inclusions: 'Power BI dashboards replacing manual reporting cycles, satellite scheduling automation, CCTV analytics removing manual video review across 7 deployments.',
                     exclusions: 'Overhead for adoption and training; hours saved by indirect or downstream users not counted; one-time project hours excluded.',
                 },
                 {
@@ -7305,14 +7331,14 @@ flowchart LR
                 },
                 {
                     value: '65+', label: 'Data Products Shipped',
-                    how: 'Combined: 40+ governed datasets, 25+ reports, 17 reusable modular pipelines, 10 apps, 3 AI agents (training compliance, manufacturing process drift, manpower resource leveling for facility people flow), 7 Computer Vision custom deployments with trained algorithms. Deployed across USA (Los Angeles + Groton CT), Singapore, Malaysia, Vietnam, Canada, and Japan — including site visits, manufacturing evaluations, key stakeholder presentations, and international relations.',
+                    how: 'Combined: 40+ governed datasets, 25+ reports, 17 reusable modular pipelines, 10 apps, 3 AI agents (training compliance, manufacturing process drift, manpower resource leveling for facility people flow), 7 Computer Vision custom deployments with trained algorithms. Deployed across USA (Los Angeles, Boston, North Kingstown RI), Singapore, Malaysia, Vietnam, Canada, and Japan — including site visits, manufacturing evaluations, key stakeholder presentations, and international relations.',
                     context: 'Shipped to production across pharma, defense, e-commerce, SaaS, aerospace, and education - each product delivered to real stakeholders with measurable adoption. Work spans governed datasets, dashboards, apps, AI agents, reusable pipelines, and computer vision deployments.',
-                    inclusions: 'Takeda Power BI dashboards and semantic models (Los Angeles), Chewy research deliverables (Los Angeles), Electric Boat knowledge base (Groton CT), satellite algorithm output (aerospace), SPOT wireframes, AI agent deployments, CV system rollouts (Singapore + Malaysia + Vietnam), wilderness leadership programs (Canada), manufacturing site work (Japan).',
+                    inclusions: 'Takeda Power BI dashboards and semantic models (Los Angeles), Chewy research deliverables (Boston), Electric Boat knowledge base (North Kingstown RI), satellite algorithm output (aerospace), SPOT wireframes, AI agent deployments, CV system rollouts (Singapore + Malaysia + Vietnam), wilderness leadership programs (Canada), manufacturing site work (Japan).',
                     exclusions: 'Draft or internal working documents not formally delivered; proof-of-concept prototypes not taken to production; countries interfaced with through international partner teams only.',
                 },
                 {
-                    value: '37+', label: 'People Coached',
-                    how: '37 direct: 24 from Takeda (Power BI, SQL, data modeling), 6 from Chewy, 4 from General Dynamics, and the remainder from other worksites. Does not include coaching during product rollouts.',
+                    value: '400+', label: 'People Coached',
+                    how: '400+ Takeda teammates coached in group sessions on checking AI outputs against validated enterprise datasets, plus 37 coached one-on-one: 24 at Takeda (Power BI, SQL, data modeling), 6 at Chewy, 4 at General Dynamics, and the rest at other worksites.',
                     context: 'Enablement-focused - training practitioners to be self-sufficient, not just delivering outputs. Includes formal training sessions, 1:1 mentoring, and community of practice facilitation.',
                     inclusions: 'Takeda data visualization CoP (Power BI + SQL), Chewy analytics training, General Dynamics process training, Canadian wilderness leadership program (15 direct trainees).',
                     exclusions: 'Indirect organizational learning; end-users coached during product rollouts; presentation audience members.',
@@ -7359,12 +7385,15 @@ flowchart LR
             function buildKpiDashboard() {
                 var grid = document.getElementById('kpi-grid');
                 if (!grid) return;
+                // I clear the static fallback tiles before building the interactive ones
+                grid.innerHTML = '';
                 var tileEls = [];
                 KPI_DATA.forEach(function(kpi) {
                     var tile = document.createElement('div');
                     tile.className = 'kpi-tile';
                     var parsed = parseKpiValue(kpi.value);
-                    var initVal = parsed ? formatKpiNum(0, parsed) : kpi.value;
+                    // I render the final value up front so crawlers, link previews and screen readers never see "$0.0M+"
+                    var initVal = kpi.value;
                     var subtitleHtml = kpi.subtitle ? '<div class="kpi-subtitle">' + kpi.subtitle + '</div>' : '';
                     tile.innerHTML =
                         '<button class="kpi-info-btn" aria-label="About this KPI"><i class="fas fa-info"></i></button>' +
@@ -7391,29 +7420,7 @@ flowchart LR
                     tileEls.push(tile);
                 });
 
-                // Staggered count-up on first intersection (40ms per tile per ui-ux-pro-max spec)
-                if ('IntersectionObserver' in window) {
-                    var observer = new IntersectionObserver(function(entries) {
-                        entries.forEach(function(entry) {
-                            if (!entry.isIntersecting) return;
-                            var tile = entry.target;
-                            var idx = tileEls.indexOf(tile);
-                            var valueEl = tile.querySelector('[data-kpi-target]');
-                            if (!valueEl || valueEl.dataset.counted) return;
-                            valueEl.dataset.counted = '1';
-                            var parsed = parseKpiValue(valueEl.dataset.kpiTarget);
-                            if (parsed) runCountUp(valueEl, parsed, idx * 40);
-                            observer.unobserve(tile);
-                        });
-                    }, { threshold: 0.3 });
-                    tileEls.forEach(function(t) { observer.observe(t); });
-                } else {
-                    // Fallback: show final values immediately
-                    tileEls.forEach(function(t) {
-                        var el = t.querySelector('[data-kpi-target]');
-                        if (el) el.textContent = el.dataset.kpiTarget;
-                    });
-                }
+                // I dropped the scroll-triggered count-up: it reset each tile to zero first, which is what the audit flagged
             }
             buildKpiDashboard();
         })();
