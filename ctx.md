@@ -21,7 +21,7 @@ Tyler Vincent is a Data Engineer (Analytics/BI) with 5+ years building end-to-en
 - Fluent in both engineering/operations constraints and C-level strategy
 - Has designed solutions with manufacturing teams, IT, Quality, and Finance simultaneously
 - Can explain complex analytics to operators on the shop floor or CFOs in the boardroom
-- Coaches teams (20+ people trained in Power BI, SQL, analytics approaches)
+- Coaches teams (400+ teammates in group sessions at Takeda, plus 37 one-on-one in Power BI, SQL, and data modeling)
 
 **Problem-Solving Approach:**
 - Starts by asking "what decision needs to be made?" rather than "what data can we build?"
@@ -238,7 +238,7 @@ Tyler builds systems that work *and* that people actually use. He's not grinding
 - Deep technical chops (data engineering, ML, optimization, SQL, Python)
 - Field credibility (defense, pharma manufacturing, aerospace, e-commerce, startups)
 - Communication range (can translate between shop floor and executive level)
-- Coaching ability (20+ people trained; impact compounds beyond his own code)
+- Coaching ability (400+ teammates coached; impact compounds beyond his own code)
 
 **Track Record:**
 - Delivered across 6 industries with different constraints and requirements
