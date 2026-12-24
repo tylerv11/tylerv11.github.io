@@ -2,6 +2,12 @@
 
 Notes on notable site changes, newest first.
 
+## 2026-12-23 — Homelab tile: live status and simpler diagram
+
+**index.html** — build stages now show green for done and amber for next instead of
+red. The network diagram was redrawn around the services that are actually running,
+with one "AI Agents" box, and the unbuilt public website path was removed.
+
 ## 2026-09-17 — Career carousel: process-card redesign
 
 **education.html** — the 8-card Apple Cards carousel on the Education page.
