@@ -5,7 +5,6 @@ const PAGE_CACHE   = CACHE_VERSION + '-pages';
 const PRECACHE_STATIC = [
   '/favicon.svg',
   '/portfolio-assistant.js',
-  '/video-wrap.css',
 ];
 
 const PRECACHE_PAGES = [
