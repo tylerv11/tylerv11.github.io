@@ -2,6 +2,11 @@
 
 Notes on notable site changes, newest first.
 
+## 2026-12-23 — G2-Coder: glasses preview and microphone screens
+
+**index.html** — the G2-Coder tile shows a preview of the glasses when opened.
+**g2-coder.html** — added the two microphone screens and updated the store status.
+
 ## 2026-12-23 — Homelab tile: live status and simpler diagram
 
 **index.html** — build stages now show green for done and amber for next instead of

@@ -40,6 +40,8 @@
         .related-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
         .text-link { display: inline-block; padding: 10px 13px; border: 1px solid var(--line); border-radius: 7px; color: var(--text); font-size: .83rem; text-decoration: none; }
         @media (max-width: 640px) { .wrap { width: min(100% - 28px, 1180px); } main { padding-top: 30px; } .viewer { height: 65vh; min-height: 390px; } .viewer-label span { display: none; } }
+        .mic { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 16px; }
+        .mic img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
         .shot { display: block; width: 100%; border: 1px solid var(--line); border-radius: 12px; margin-bottom: 24px; }
         .list { max-width: 790px; color: var(--muted); line-height: 1.8; padding-left: 20px; }
     </style>
@@ -54,10 +56,11 @@
         <div class="eyebrow">Side project / Smart glasses</div>
         <h1>G2-Coder</h1>
         <p class="intro">Run Claude Code, Codex, Gemini CLI and Hermes from Even Realities G2 smart glasses. Read along as they work, approve a step with a tap, or hold and say what's next. It all runs on your own computers.</p>
-        <p class="disclaimer">Open source under the MIT license. It is not yet listed in the Even Hub store; you can build it from the GitHub repository. G2-Coder is an independent project and isn't affiliated with Anthropic, OpenAI, Google, Nous Research or Even Realities.</p>
+        <p class="disclaimer">Open source under the MIT license. It has been submitted to the Even Hub store and is in review. Until it is approved, you can build it from the GitHub repository. G2-Coder is an independent project and isn't affiliated with Anthropic, OpenAI, Google, Nous Research or Even Realities.</p>
         <div class="actions">
             <a class="button primary" href="https://github.com/tylerv11/g2-coder" target="_blank" rel="noopener">View on GitHub &#8599;</a>
             <a class="button" href="https://github.com/tylerv11/g2-coder/blob/main/docs/guide.md" target="_blank" rel="noopener">Read the guide &#8599;</a>
+            <a class="button" href="https://hub.evenrealities.com/" target="_blank" rel="noopener">Even Hub (in review) &#8599;</a>
         </div>
         <img class="shot" src="images/g2-coder/banner.png" alt="G2-Coder: see, approve and talk to your coding agents from Even Realities G2 glasses">
         <img class="shot" src="images/g2-coder/screens.png" alt="Four screens: approving a tool call, talking, starting a session and following the work">
@@ -69,6 +72,14 @@
                 <li>Turns your voice into text on your own computer, with no API key.</li>
                 <li>Starts new sessions or picks up recent ones.</li>
             </ul>
+        </section>
+        <section class="related">
+            <h2>Talking to a session</h2>
+            <p>Hold the touchpad and speak. The words appear as you talk, and nothing is sent until you tap.</p>
+            <div class="mic">
+                <img src="images/g2-coder/mic-listening.webp" width="656" height="352" loading="lazy" alt="Glasses screen while holding to talk: Listening 5s, with the spoken words underneath">
+                <img src="images/g2-coder/mic-confirm.webp" width="656" height="352" loading="lazy" alt="Glasses screen after letting go: the message, with tap to send, hold to redo, double-tap to cancel">
+            </div>
         </section>
         <section class="related">
             <h2>How it works</h2>
