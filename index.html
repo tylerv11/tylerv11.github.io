@@ -1495,6 +1495,9 @@
             margin-top: 28px;
         }
 
+        /* Desktop: each side is its own column, so opening a tile only moves the tiles below it */
+        .exp-tiles-col { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+
         .exp-tile {
             background: var(--bg-card);
             border: 1px solid var(--border-subtle);
@@ -5899,12 +5902,61 @@ flowchart LR
             } else {
                 tile.classList.add('open');
                 header.setAttribute('aria-expanded', 'true');
+            }
+            balancers.forEach(function(balance) { balance(); });
+            if (!isOpen) {
                 // Scroll tile into view smoothly after animation starts
                 window.setTimeout(function() {
                     tile.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
                 }, 80);
             }
         }
+
+        // Two independent columns on desktop, the original single list on mobile.
+        var balancers = [];
+        (function() {
+            var mobile = window.matchMedia('(max-width: 860px)');
+            document.querySelectorAll('.exp-tiles').forEach(function(grid) {
+                var tiles = Array.from(grid.children);
+                var cols = [0, 1].map(function() {
+                    var col = document.createElement('div');
+                    col.className = 'exp-tiles-col';
+                    return col;
+                });
+                function layout() {
+                    if (mobile.matches) {
+                        grid.replaceChildren.apply(grid, tiles);
+                    } else {
+                        tiles.forEach(function(tile, i) { cols[i % 2].appendChild(tile); });
+                        grid.replaceChildren(cols[0], cols[1]);
+                    }
+                }
+                // Settled height of a tile, even while it is still animating open or closed.
+                function heightOf(tile) {
+                    var h = tile.querySelector('.exp-tile-header').offsetHeight;
+                    if (tile.classList.contains('open')) h += tile.querySelector('.exp-tile-body-inner').scrollHeight;
+                    return h + 16;
+                }
+                // Move closed tiles from the end of the taller column to the shorter one, so both end about level.
+                function balance() {
+                    if (mobile.matches) return;
+                    var focused = document.activeElement;
+                    for (var n = 0; n < tiles.length; n++) {
+                        var sums = cols.map(function(col) {
+                            return Array.from(col.children).reduce(function(sum, t) { return sum + heightOf(t); }, 0);
+                        });
+                        var tall = sums[0] >= sums[1] ? 0 : 1;
+                        var last = cols[tall].lastElementChild;
+                        if (!last || last.classList.contains('open') || sums[1 - tall] + heightOf(last) >= sums[tall]) break;
+                        cols[1 - tall].appendChild(last);
+                    }
+                    if (focused && focused !== document.activeElement && grid.contains(focused)) focused.focus({ preventScroll: true });
+                }
+                layout();
+                mobile.addEventListener('change', function() { layout(); balance(); });
+                balancers.push(balance);
+            });
+        })();
 
         // ===== WEATHER - Los Angeles (Open-Meteo free API) =====
         async function fetchWeather() {

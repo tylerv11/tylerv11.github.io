@@ -2,6 +2,12 @@
 
 Notes on notable site changes, newest first.
 
+## 2026-12-23 — Project tiles: no gap beside an open tile
+
+**index.html** — on desktop each side of the project tiles is its own column, so opening
+one no longer stretches its neighbour, and the last tiles move over to keep both sides
+about level. Mobile keeps the single list.
+
 ## 2026-12-23 — G2-Coder: glasses preview and microphone screens
 
 **index.html** — the G2-Coder tile shows a preview of the glasses when opened.
