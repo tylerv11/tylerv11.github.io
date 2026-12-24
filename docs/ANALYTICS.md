@@ -22,7 +22,7 @@ tylerv11.github.io  ──POST /collect──▶  Cloudflare Worker  ──▶  
 | Health probe | `.github/workflows/analytics-health.yml` (this repo) | weekdays 02:00 PT |
 
 Worker URL: `https://portfolio-analytics.tylervincent-ai.workers.dev`
-Cloudflare account: **tylervincent.ai@gmail.com** (not the account Hermes uses).
+Cloudflare account: a dedicated one (not the account Hermes uses).
 
 **Why the Worker lives in a separate repo:** this site's repo is public. The
 tracker and dashboard have to be public too — a browser has to download them
