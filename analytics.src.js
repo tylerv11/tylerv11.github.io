@@ -1,5 +1,5 @@
 /* Portfolio click-analytics tracker. Zero deps, defer-loaded, sendBeacon-first.
-   Taxonomy + self-exclusion: docs/ANALYTICS-PLAN.md §5-6 */
+   Taxonomy + self-exclusion: docs/ANALYTICS.md */
 (function () {
   'use strict';
   var WORKER_URL = 'https://portfolio-analytics.tylervincent-ai.workers.dev';
