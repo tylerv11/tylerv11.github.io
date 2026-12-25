@@ -1,8 +1,7 @@
 # Portfolio analytics — runbook
 
 How the click analytics on tylerv11.github.io works, and what to do when it
-misbehaves. Design rationale lives in [ANALYTICS-PLAN.md](./ANALYTICS-PLAN.md);
-this file is the operational half.
+misbehaves. This is the operational runbook.
 
 ## The shape of it
 
