@@ -2737,6 +2737,26 @@
             .hero-actions > a { width: 100%; justify-content: center; }
         }
 
+        /* Keep the homepage's related proof and work sections visually connected. */
+        #kpi-dashboard { padding-bottom: 24px; }
+        #systems { padding-top: 24px; padding-bottom: 32px; }
+        #work { padding-top: 32px; padding-bottom: 40px; }
+        #projects { padding-top: 40px; }
+        #systems .section-header,
+        #work .section-header,
+        #projects .section-header { margin-bottom: 32px; }
+        #projects > .exp-tiles { margin-top: 14px; }
+
+        @media (max-width: 768px) {
+            #kpi-dashboard { padding-bottom: 16px; }
+            #systems { padding-top: 16px; padding-bottom: 24px; }
+            #work { padding-top: 24px; padding-bottom: 24px; }
+            #projects { padding-top: 24px; }
+            #systems .section-header,
+            #work .section-header,
+            #projects .section-header { margin-bottom: 24px; }
+        }
+
         /* ===== SITE ASSISTANT ===== */
         #site-assistant { position: fixed; bottom: 90px; right: 24px; z-index: 5000; }
         #sa-toggle {
@@ -3496,7 +3516,7 @@
     </div>
 
     <!-- ===== SYSTEMS FOCUS ===== -->
-    <section class="section" id="systems" style="padding-top: 40px;">
+    <section class="section" id="systems">
         <div class="section-header reveal">
             <div class="section-label">What I Work On</div>
             <h2 class="section-heading">Data products that make operations <span class="muted">measurable, governed, and easier to improve.</span></h2>
@@ -3891,7 +3911,7 @@
         </div>
 
         <!-- ===== AI COUNCIL EXP TILE (collapsed by default) ===== -->
-        <div class="exp-tile reveal" id="exp-tile-openclaw" style="margin-bottom:28px;">
+        <div class="exp-tile reveal" id="exp-tile-openclaw">
             <div class="exp-tile-header" onclick="toggleExpTile('openclaw')" role="button" aria-expanded="false" aria-controls="exp-body-openclaw">
                 <div class="exp-tile-icon-wrap">
                     <i class="fas fa-robot" style="color:var(--accent-warm)"></i>
